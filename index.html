@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChCoffe - Inicio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="/img/icono.png" alt="Logo Bean Scene" class="logo-icon" style="width: 30px; height: 30px; border-radius: 50%;">
+            ChCoffe
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="/HTML/menu.html">Menú</a>
+        </nav>
+        <button class="btn">Registrarse</button>
+    </header>
+
+    <section class="carousel-container">
+        <div class="carousel-slide" id="carouselSlide">
+            <img src="/img/ca1.jpg" alt="Imagen 1 del Carrusel">
+            <img src="/img/ca2.jpg" alt="Imagen 2 del Carrusel">
+            <img src="/img/ca3.jpg" alt="Imagen 3 del Carrusel">
+            <img src="/img/ca4.jpg" alt="Imagen 4 del Carrusel">
+        </div>
+        <button class="carousel-btn prev-btn" id="prevBtn">&#10094;</button>
+        <button class="carousel-btn next-btn" id="nextBtn">&#10095;</button>
+    </section>
+
+    <section class="about-section">
+        <div class="about-text">
+            <h2>Cafe de Chiapas</h2>
+            <p>El café de Chiapas es una denominación de origen dada a un tipo particular de café. El clima ideal y la altitud de la región permiten una excelente producción de granos de la más alta calidad. Nuestro café es seleccionado cuidadosamente para brindar una experiencia sensorial única, con aromas intensos y un sabor que refleja la riqueza de nuestras tierras. Descubre la magia de Chiapas en cada taza.</p>
+        </div>
+        <div class="about-image">
+            <img src="/img/cafech.jpg" alt="Granos de café de Chiapas">
+        </div>
+    </section>
+
+    
+    <section class="products-section">
+        <h2>Nuestras mezclas</h2>
+        <div class="product-grid">
+            <article class="product-card">
+                <img src="/img/cappu.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Café, leche y espuma</p>
+                <span class="price">$45.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+            <article class="product-card">
+                <img src="/img/chai.jpg" alt="Chai Latte">
+                <h3>Chai Latte</h3>
+                <p>Té chai con leche al vapor</p>
+                <span class="price">$50.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+            <article class="product-card">
+                <img src="/img/mac.png" alt="Macchiato">
+                <h3>Macchiato</h3>
+                <p>Café espresso con leche</p>
+                <span class="price">$40.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+            <article class="product-card">
+                <img src="/img/es.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Café puro y concentrado</p>
+                <span class="price">$35.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <h2>¿Por qué somos diferentes?</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <img src="/img/ic1.png" alt="Mejores Granos" class="feature-icon-img" style="width: 40px; margin-bottom: 15px;">
+                <p>Los mejores Granos</p>
+            </div>
+            <div class="feature-item">
+                <img src="/img/ic2.png" alt="Mejor Calidad" class="feature-icon-img" style="width: 40px; margin-bottom: 15px;">
+                <p>La mejor Calidad</p>
+            </div>
+            <div class="feature-item">
+                <img src="/img/ic3.png" alt="Aroma Extraordinario" class="feature-icon-img" style="width: 40px; margin-bottom: 15px;">
+                <p>Un aroma Extraordinario</p>
+            </div>
+            <div class="feature-item">
+                <img src="/img/ic4.png" alt="Precio Accesible" class="feature-icon-img" style="width: 40px; margin-bottom: 15px;">
+                <p>Precio Accesible</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <p style="margin-bottom: 10px; font-weight: 500;">Síguenos en nuestras redes</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="contact-info">
+            <p style="font-weight: 500; margin-bottom: 10px;">Contáctanos</p>
+            <p>+52 967 123 4567</p>
+            <p>contacto@example.com</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slide = document.getElementById('carouselSlide');
+            const images = document.querySelectorAll('.carousel-slide img');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            let counter = 0;
+
+            const updateSlide = () => {
+                slide.style.transform = `translateX(-${counter * 100}%)`;
+            };
+
+            nextBtn.addEventListener('click', () => {
+                counter++;
+                if (counter >= images.length) {
+                    counter = 0;
+                }
+                updateSlide();
+            });
+
+            prevBtn.addEventListener('click', () => {
+                counter--;
+                if (counter < 0) {
+                    counter = images.length - 1;
+                }
+                updateSlide();
+            });
+
+            setInterval(() => {
+                counter++;
+                if (counter >= images.length) {
+                    counter = 0;
+                }
+                updateSlide();
+            }, 4000);
+        });
+    </script>
+</body>
+</html>

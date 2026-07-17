@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChCoffe-menu</title>
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+<body class="menu-page">
+
+    <header>
+        <div class="logo">
+           
+            <img src="/img/icono.png" alt="Logo Bean Scene" style="width: 30px; height: 30px; border-radius: 50%;">
+            ChCoffe 
+        </div>
+        <nav>
+            <a href="/index.html">Home</a>
+            <a href="/HTML/menu.html">Menú</a>
+        </nav>
+        <button class="btn">Registrarse</button>
+    </header>
+
+    
+    <main class="products-section">
+        <div class="menu-page-header">
+            <h2>Menú</h2>
+        </div>
+        
+        
+        <div class="menu-tabs">
+            <button id="btn-calientes" class="menu-tab active" onclick="cambiarMenu('calientes')">Calientes</button>
+            <button id="btn-frios" class="menu-tab" onclick="cambiarMenu('frios')">Fríos</button>
+        </div>
+
+        
+        <div id="menu-calientes" class="product-grid">
+            <article class="product-card">
+                <img src="/img/cappu.jpg" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Café, leche y espuma</p>
+                <span class="price">$45.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/chai.jpg" alt="Chai Latte">
+                <h3>Chai Latte</h3>
+                <p>Té chai con leche al vapor</p>
+                <span class="price">$50.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/mac.png" alt="Macchiato">
+                <h3>Macchiato</h3>
+                <p>Café espresso con leche</p>
+                <span class="price">$40.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/es.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>Café puro y concentrado</p>
+                <span class="price">$35.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+        </div>
+
+        <div id="menu-frios" class="product-grid" style="display: none;">
+            <article class="product-card">
+                <img src="/img/fr.jpg" alt="Frappuccino Clásico">
+                <h3>Frappuccino Clásico</h3>
+                <p>Café helado con crema batida</p>
+                <span class="price">$65.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/ice.jpg" alt="Iced Latte">
+                <h3>Iced Latte</h3>
+                <p>Espresso frío con leche y hielo</p>
+                <span class="price">$55.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/cold.jpg" alt="Cold Brew">
+                <h3>Cold Brew</h3>
+                <p>Café extraído en frío por 24h</p>
+                <span class="price">$50.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/icedm.jpg" alt="Iced Mocha">
+                <h3>Iced Mocha</h3>
+                <p>Espresso, chocolate y leche con hielo</p>
+                <span class="price">$60.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/frca.jpg" alt="Frappuccino Caramelo">
+                <h3>Frap Caramelo</h3>
+                <p>Bebida mezclada con salsa de caramelo</p>
+                <span class="price">$70.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/smm.jpg" alt="Smoothie Mango">
+                <h3>Smoothie de Mango</h3>
+                <p>Fruta natural triturada con hielo</p>
+                <span class="price">$60.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/te.jpg" alt="Té Helado">
+                <h3>Té Helado</h3>
+                <p>Té negro refrescante con limón</p>
+                <span class="price">$45.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+
+            <article class="product-card">
+                <img src="/img/iceda.jpg" alt="Iced Americano">
+                <h3>Iced Americano</h3>
+                <p>Espresso con agua fría y hielos</p>
+                <span class="price">$40.00</span>
+                <button class="btn btn-small">Ordenar</button>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div>
+            <p style="margin-bottom: 10px; font-weight: 500;">Síguenos en nuestras redes</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="contact-info">
+            <p style="font-weight: 500; margin-bottom: 10px;">Contáctanos</p>
+            <p>+52 967 123 4567</p>
+            <p>contacto@example.com</p>
+        </div>
+    </footer>
+
+    <script>
+        function cambiarMenu(categoria) {
+            const menuCalientes = document.getElementById('menu-calientes');
+            const menuFrios = document.getElementById('menu-frios');
+            
+            const btnCalientes = document.getElementById('btn-calientes');
+            const btnFrios = document.getElementById('btn-frios');
+
+            if (categoria === 'calientes') {
+                menuCalientes.style.display = 'grid';
+                menuFrios.style.display = 'none';
+                
+                btnCalientes.classList.add('active');
+                btnFrios.classList.remove('active');
+            } else if (categoria === 'frios') {
+                menuFrios.style.display = 'grid';
+                menuCalientes.style.display = 'none';
+                
+                btnFrios.classList.add('active');
+                btnCalientes.classList.remove('active');
+            }
+        }
+    </script>
+</body>
+</html>
